@@ -1,0 +1,11 @@
+{
+    "name": "izabelcavassim/test",
+    "homePage": "https://github.com/izabelcavassim/test",
+    "repos": {
+        "https://github.com/nf-core/modules.git": {
+            "modules": {
+                "nf-core": {}
+            }
+        }
+    }
+}
